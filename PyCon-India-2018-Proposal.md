@@ -82,7 +82,7 @@ Note: that the notebooks are hosted statically, you can download from [here](htt
 SymPy India developers will be conducting the workshop: 
 
 * [Sidhant Nagpal](https://github.com/sidhantnagpal): NSIT Delhi | Core Developer at SymPy, GSoC 2018 | Discrete module
-* [Yathartha Johsi](https://github.com/Yathartha22): BTKIT Dwarahat | Core Developer at Sympy, GSoC 2018 | Solvers Module
+* [Yathartha Joshi](https://github.com/Yathartha22): BTKIT Dwarahat | Core Developer at Sympy, GSoC 2018 | Solvers Module
 
 # Speaker Links:
 

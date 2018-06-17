@@ -83,6 +83,7 @@ SymPy India developers will be conducting the workshop:
 
 * [Sidhant Nagpal](https://github.com/sidhantnagpal): NSIT Delhi | Core Developer at SymPy, GSoC 2018 | Discrete module
 * [Yathartha Joshi](https://github.com/Yathartha22): BTKIT Dwarahat | Core Developer at Sympy, GSoC 2018 | Solvers Module
+* [Ravicharan](https://github.com/RavicharanN): IIIT Allahabad | Core Developer at Symyp, GSoC 2018 | Combinatorics module
 
 # Speaker Links:
 

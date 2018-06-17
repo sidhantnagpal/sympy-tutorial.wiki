@@ -84,6 +84,7 @@ SymPy India developers will be conducting the workshop:
 * [Sidhant Nagpal](https://github.com/sidhantnagpal): NSIT Delhi | Core Developer at SymPy, GSoC 2018 | Discrete module
 * [Yathartha Joshi](https://github.com/Yathartha22): BTKIT Dwarahat | Core Developer at Sympy, GSoC 2018 | Solvers Module
 * [Ravicharan](https://github.com/RavicharanN): IIIT Allahabad | Core Developer at Sympy, GSoC 2018 | Combinatorics module
+* [Shekhar Prasad Rajak](https://github.com/Shekharrajak): GSoC 2016 | Solvers
 
 # Speaker Links:
 
@@ -99,3 +100,4 @@ SymPy India developers will be conducting the workshop:
 * Symbolic Compution with Python using SymPy Beginner, SciPy 2016: [https://www.youtube.com/watch?v=AqnpuGbM6-Q](https://www.youtube.com/watch?v=AqnpuGbM6-Q)
 * SymPy Tutorial, SciPy 2014: [https://www.youtube.com/watch?v=Lgp442bibDM](https://www.youtube.com/watch?v=Lgp442bibDM)
 * SymPy Tutorial, SciPy 2013: [https://www.youtube.com/watch?v=dAgShwIx72c](https://www.youtube.com/watch?v=dAgShwIx72c)
+* PyCon India - 2017 : [Computer aided algebra system (CAS) for different programming languages using SymEngine and SymPy](https://in.pycon.org/cfp/2017/proposals/computer-aided-algebra-system-cas-for-different-programming-languages-using-symengine-and-sympy~eXnob/)

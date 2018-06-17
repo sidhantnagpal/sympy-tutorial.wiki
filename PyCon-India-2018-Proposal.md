@@ -85,6 +85,7 @@ SymPy India developers will be conducting the workshop:
 * [Yathartha Joshi](https://github.com/Yathartha22): BTKIT Dwarahat | Core Developer at Sympy, GSoC 2018 | Solvers Module
 * [Ravicharan](https://github.com/RavicharanN): IIIT Allahabad | Core Developer at Sympy, GSoC 2018 | Combinatorics module
 * [Shekhar Prasad Rajak](https://github.com/Shekharrajak): GSoC 2016 | Solvers
+* [Jashanpreet Singh](https://github.com/jashan498): TIET Patiala | Core Developer at Sympy, GSoC 2018 | Beam Bending module
 
 # Speaker Links:
 

@@ -1,7 +1,6 @@
 # Information
 
 * Proposal link: (pending)
-* Workshop website: (pending)
 * Workshop schedule: (pending)
 * Place: Hyderabad International Convention Centre (HICC), Hyderabad, India
 
@@ -89,8 +88,7 @@ SymPy India developers will be conducting the workshop:
 
 # Speaker Links:
 
-* Workshop resource website: (pending)
-* Resource repository: (pending)
+* Resource repository: https://github.com/sidhantnagpal/sympy-tutorial/tree/PyConIndia18
 * SymPy website: http://www.sympy.org/en/index.html 
 * SymPy live: http://live.sympy.org/ 
 * GitHub repository: https://github.com/sympy/sympy

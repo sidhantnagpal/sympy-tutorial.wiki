@@ -1,6 +1,6 @@
 # Information
 
-* Proposal link: (pending)
+* Proposal link: [https://in.pycon.org/cfp/2018/proposals/symbolic-computation-with-python-using-sympy~aAold/](https://in.pycon.org/cfp/2018/proposals/symbolic-computation-with-python-using-sympy~aAold/)
 * Workshop schedule: (pending)
 * Place: Hyderabad International Convention Centre (HICC), Hyderabad, India
 
@@ -72,9 +72,10 @@ Other alternative installation instructions can be found here: http://docs.sympy
 
 SymPy team has developed and delivered many talks and tutorials at SciPy and other conferences. 
 We are constantly building on new content and improving the present at the same time. 
-The website for the workshop at PyCon India 2015 is [here](http://iamit.in/sympy-pycon/). 
-You can find the introduction slides [here](http://iamit.in/sympy-pycon/pycon2015.pdf), the sphinx tutorial [here](http://iamit.in/sympy-pycon/html/) and the exercises in form of IPython notebooks [here](http://nbviewer.ipython.org/github/aktech/sympy-pycon/tree/master/PyCon%20material/tutorial_exercises/). 
-Note: that the notebooks are hosted statically, you can download from [here](http://iamit.in/sympy-pycon/tutorial_exercises.zip) and run locally to have an interactive session.
+The website for the workshop at PyCon India 2015 is [here](http://iamit.in/sympy-tutorial/html/). 
+You can find the introduction slides [here](http://iamit.in/sympy-tutorial/pycon2015.pdf), the sphinx tutorial [here](http://iamit.in/sympy-tutorial/html/) and the exercises in form of IPython notebooks.
+
+Note: the notebooks are hosted statically, you can download from [here](http://iamit.in/sympy-tutorial/tutorial_exercises.zip) and run locally to have an interactive session.
 
 # Speaker Info:
 

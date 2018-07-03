@@ -10,7 +10,7 @@ In this tutorial we will introduce attendees to SymPy, a computer algebra system
 
 Attendees will take home an introductory level understanding of SymPy. This knowledge should be enough for attendees to start using SymPy for solving mathematical problems and hacking SymPy's internals (though hacking core modules may require additional expertise).
 
-SymPy is a pure Python library for symbolic mathematics. It aims to become a full-featured computer algebra system (CAS) while keeping the code as simple as possible in order to be comprehensible and easily extensible. The tutorial will cover the following topics and more.
+SymPy is a pure Python library for symbolic computation. It aims to become a full-featured computer algebra system (CAS) while keeping the code as simple as possible in order to be comprehensible and easily extensible. The tutorial will cover the following topics and more.
 
 ```
 Introduction
@@ -44,7 +44,7 @@ Calculus
     Limits
     Series Expansion
     Finite differences
-    Solvers
+Solvers
     A Note about Equations
     Solving Equations Algebraically
     Solving Differential Equations
@@ -81,10 +81,10 @@ Note: the notebooks are hosted statically, you can download from [here](http://i
 
 SymPy India developers will be conducting the workshop: 
 
+* [Shekhar Prasad Rajak](https://github.com/Shekharrajak): GSoC 2016 | Solvers module
 * [Sidhant Nagpal](https://github.com/sidhantnagpal): NSIT Delhi | Core Developer at SymPy, GSoC 2018 | Discrete module
 * [Yathartha Joshi](https://github.com/Yathartha22): BTKIT Dwarahat | Core Developer at SymPy, GSoC 2018 | Solvers module
 * [Ravicharan](https://github.com/RavicharanN): IIIT Allahabad | Core Developer at SymPy, GSoC 2018 | Combinatorics module
-* [Shekhar Prasad Rajak](https://github.com/Shekharrajak): GSoC 2016 | Solvers
 * [Jashanpreet Singh](https://github.com/jashan498): TIET Patiala | Core Developer at SymPy, GSoC 2018 | Beam Bending module
 
 # Speaker Links:

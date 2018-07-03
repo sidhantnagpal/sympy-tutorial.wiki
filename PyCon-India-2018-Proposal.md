@@ -100,4 +100,3 @@ SymPy India developers will be conducting the workshop:
 * Symbolic Compution with Python using SymPy Beginner, SciPy 2016: [https://www.youtube.com/watch?v=AqnpuGbM6-Q](https://www.youtube.com/watch?v=AqnpuGbM6-Q)
 * SymPy Tutorial, SciPy 2014: [https://www.youtube.com/watch?v=Lgp442bibDM](https://www.youtube.com/watch?v=Lgp442bibDM)
 * SymPy Tutorial, SciPy 2013: [https://www.youtube.com/watch?v=dAgShwIx72c](https://www.youtube.com/watch?v=dAgShwIx72c)
-* PyCon India - 2017 : [Computer aided algebra system (CAS) for different programming languages using SymEngine and SymPy](https://in.pycon.org/cfp/2017/proposals/computer-aided-algebra-system-cas-for-different-programming-languages-using-symengine-and-sympy~eXnob/)

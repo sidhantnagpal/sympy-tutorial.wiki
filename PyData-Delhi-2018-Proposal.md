@@ -41,7 +41,7 @@ We recommend that the attendees install the Anaconda Python distribution which i
 ```
 $ conda install numpy ipython-notebook sympy
 ```
-Other alternative installation instructions can be found here: http://docs.sympy.org/dev/install.html
+Other alternative installation instructions can be found here: [http://docs.sympy.org/dev/install.html](http://docs.sympy.org/dev/install.html).
 
 ## Content URLs:
 

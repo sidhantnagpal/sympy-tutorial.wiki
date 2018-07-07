@@ -1,1 +1,1 @@
-Welcome to the pycon-sympy wiki!
+Welcome to the sympy-tutorial wiki!

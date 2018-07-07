@@ -89,14 +89,14 @@ SymPy India developers will be conducting the workshop:
 
 # Speaker Links:
 
-* Resource repository: https://github.com/sidhantnagpal/sympy-tutorial/tree/PyConIndia18
-* SymPy website: http://www.sympy.org/en/index.html 
-* SymPy live: http://live.sympy.org/ 
-* GitHub repository: https://github.com/sympy/sympy
+* Resource repository: [https://git.io/sympy-pycon-india-18](https://git.io/sympy-pycon-india-18)
+* SymPy website: [http://www.sympy.org/en/index.html](http://www.sympy.org/en/index.html) 
+* SymPy live: [http://live.sympy.org/](http://live.sympy.org/)  
+* GitHub repository: [https://github.com/sympy/sympy](https://github.com/sympy/sympy)
 
 **Link to previous SymPy Tutorials/Talks**
-* Automatic Code Generation with SymPy, SciPy 2017: [https://www.youtube.com/watch?v=5jzIVp6bTy0](https://www.youtube.com/watch?v=5jzIVp6bTy0)
-* SymPy, EuroSciPy 2017: [https://www.youtube.com/watch?v=nfRyux3wEhw](https://www.youtube.com/watch?v=nfRyux3wEhw)
-* Symbolic Compution with Python using SymPy Beginner, SciPy 2016: [https://www.youtube.com/watch?v=AqnpuGbM6-Q](https://www.youtube.com/watch?v=AqnpuGbM6-Q)
-* SymPy Tutorial, SciPy 2014: [https://www.youtube.com/watch?v=Lgp442bibDM](https://www.youtube.com/watch?v=Lgp442bibDM)
-* SymPy Tutorial, SciPy 2013: [https://www.youtube.com/watch?v=dAgShwIx72c](https://www.youtube.com/watch?v=dAgShwIx72c)
+* Automatic Code Generation with SymPy, SciPy 2017: [https://youtu.be/5jzIVp6bTy0](https://youtu.be/5jzIVp6bTy0)
+* SymPy, EuroSciPy 2017: [https://youtu.be/nfRyux3wEhw](https://youtu.be/nfRyux3wEhw)
+* Symbolic Compution with Python using SymPy Beginner, SciPy 2016: [https://youtu.be/AqnpuGbM6-Q](https://youtu.be/AqnpuGbM6-Q)
+* SymPy, SciPy 2014: [https://youtu.be/Lgp442bibDM](https://youtu.be/Lgp442bibDM)
+* Symbolic Computing with SymPy, SciPy 2013: [https://youtu.be/dAgShwIx72c](https://youtu.be/dAgShwIx72c)

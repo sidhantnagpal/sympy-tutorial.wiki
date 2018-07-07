@@ -77,7 +77,7 @@ You can find the introduction slides [here](https://sidhantnagpal.github.io/symp
 
 Note: The notebooks are hosted statically, you can download the zip from [here](https://sidhantnagpal.github.io/sympy-tutorial/tutorial_exercises.zip) and run locally to have an interactive session.
 
-See Also: Workshop website for PyCon conference in [2015](http://iamit.in/sympy-tutorial/html/index.html), SciPy conference in [2014](https://www.asmeurer.com/scipy-2014-tutorial/html/index.html) and [2013](https://certik.github.io/scipy-2013-tutorial/html/index.html).
+See Also: Workshop content for PyCon conference in [2015](http://iamit.in/sympy-tutorial/html/index.html), SciPy conference in [2016](https://github.com/sympy/scipy-2016-tutorial), [2014](https://www.asmeurer.com/scipy-2014-tutorial/html/index.html) and [2013](https://certik.github.io/scipy-2013-tutorial/html/index.html).
 
 # Speaker Info:
 

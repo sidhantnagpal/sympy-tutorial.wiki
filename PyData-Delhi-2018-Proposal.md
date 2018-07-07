@@ -47,10 +47,10 @@ Other alternative installation instructions can be found here: http://docs.sympy
 
 SymPy team has developed and delivered many talks and tutorials at SciPy and other conferences. 
 We are constantly building on new content and improving the present at the same time. 
-The website for the workshop at PyCon India 2015 is [here](http://iamit.in/sympy-tutorial/html/). 
-You can find the introduction slides [here](http://iamit.in/sympy-tutorial/pycon2015.pdf), the sphinx tutorial [here](http://iamit.in/sympy-tutorial/html/) and the exercises in form of IPython notebooks.
+The website for the workshop at SciPy is [here](https://www.asmeurer.com/scipy-2014-tutorial/html/index.html). 
+You can find the introduction slides [here](https://www.asmeurer.com/scipy-2014-tutorial/intro.pdf), the sphinx tutorial [here](http://docs.sympy.org/dev/tutorial/) and the exercises in form of IPython notebooks.
 
-Note: the notebooks are hosted statically, you can download from [here](http://iamit.in/sympy-tutorial/tutorial_exercises.zip) and run locally to have an interactive session.
+Note: The notebooks are hosted statically, you can download the zip from [here](https://github.com/sidhantnagpal/sympy-tutorial/blob/PyDataDelhi18/tutorial_exercises.zip) and run locally to have an interactive session.
 
 ## Speaker Links:
 

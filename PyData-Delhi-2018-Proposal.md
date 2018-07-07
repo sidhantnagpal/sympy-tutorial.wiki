@@ -68,7 +68,7 @@ SymPy India developers will be conducting the workshop:
 * [Sidhant Nagpal](https://github.com/sidhantnagpal): NSIT Delhi | Core Developer at SymPy, GSoC 2018 | Discrete module
 * [Yathartha Joshi](https://github.com/Yathartha22): BTKIT Dwarahat | Core Developer at SymPy, GSoC 2018 | Solvers module
 
-## Link to previous SymPy Tutorials/Talks:
+## Past SymPy Tutorials:
 
 SymPy team has delivered many talks and tutorials at SciPy, PyCon, EuroSciPy and PyData. Following are a few references for the same:
 

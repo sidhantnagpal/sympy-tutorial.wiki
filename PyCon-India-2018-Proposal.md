@@ -1,6 +1,11 @@
 # Information
 
-* Proposal link: [https://in.pycon.org/cfp/2018/proposals/symbolic-computation-with-python-using-sympy~aAold/](https://in.pycon.org/cfp/2018/proposals/symbolic-computation-with-python-using-sympy~aAold/)
+* Proposal links:
+  - [Workshop proposal](https://in.pycon.org/cfp/2018/proposals/symbolic-computation-with-python-using-sympy~aAold/)
+  
+  - [Talk proposal](https://in.pycon.org/cfp/2018/proposals/symbolic-computation-with-sympy~dGxJe/)
+
+
 * Workshop schedule: (pending)
 * Place: Hyderabad International Convention Centre (HICC), Hyderabad, India
 

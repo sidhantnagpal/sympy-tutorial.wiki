@@ -52,21 +52,14 @@ You can find the introduction slides [here](https://sidhantnagpal.github.io/symp
 
 Note: The notebooks are hosted statically, you can download the zip from [here](https://sidhantnagpal.github.io/sympy-tutorial/tutorial_exercises.zip) and run locally to have an interactive session.
 
-See Also: Workshop content for PyCon conference in [2015](http://iamit.in/sympy-tutorial/html/index.html), SciPy conference in [2016](https://github.com/sympy/scipy-2016-tutorial), [2014](https://www.asmeurer.com/scipy-2014-tutorial/html/index.html) and [2013](https://certik.github.io/scipy-2013-tutorial/html/index.html).
+See Also: Workshop content for SciPy conference in [2016](https://github.com/sympy/scipy-2016-tutorial), [2014](https://www.asmeurer.com/scipy-2014-tutorial/html/index.html) and [2013](https://certik.github.io/scipy-2013-tutorial/html/index.html) and PyCon conference in [2015](http://iamit.in/sympy-tutorial/html/index.html).
 
 ## Speaker Links:
 
-* Resource repository: [https://git.io/sympy-pydata-delhi-18](https://git.io/sympy-pydata-delhi-18)
+* Resource repository: [https://git.io/sympy-tutorial](https://git.io/sympy-tutorial)
 * SymPy website: [http://www.sympy.org/en/index.html](http://www.sympy.org/en/index.html) 
 * SymPy live: [http://live.sympy.org/](http://live.sympy.org/)  
 * GitHub repository: [https://github.com/sympy/sympy](https://github.com/sympy/sympy)
-
-## Speaker Info:
-
-SymPy India developers will be conducting the workshop: 
-
-* [Sidhant Nagpal](https://github.com/sidhantnagpal): NSIT Delhi | Core Developer at SymPy, GSoC 2018 | Discrete module
-* [Yathartha Joshi](https://github.com/Yathartha22): BTKIT Dwarahat | Core Developer at SymPy, GSoC 2018 | Solvers module
 
 ## Past SymPy Tutorials:
 
